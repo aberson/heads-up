@@ -1,5 +1,7 @@
 # heads-up
 
+> **Retired, December 2026.** This tool is no longer maintained. The repository is archived and kept read-only for reference.
+
 A local-first utility for **advisory claims** over active development work. It makes parallel
 intent visible *before* two sessions work on the same repository path, plan step, issue, or
 generated state resource. Claims expire and never become hard locks; the append-only history stays
